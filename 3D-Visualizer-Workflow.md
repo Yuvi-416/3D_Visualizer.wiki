@@ -76,11 +76,11 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
      
      ![Screenshot from 2022-08-21 14-32-14](https://user-images.githubusercontent.com/65744819/185791038-d60435b2-639b-42d8-8320-5f22bf4b0734.png)
     
-     - **Z-voxel dimension scaling factor** features: This feature is still in the experiment phase, and for now it will only work with one stack of the image.
+     - **Z-voxel dimension scaling factor** features: This feature is still in the **experiment phase**, and for now it will only work with **one stack of the image**. However, the output might not be satisfying.
 
      ![Screenshot from 2022-08-21 14-34-02](https://user-images.githubusercontent.com/65744819/185791113-fc06a584-f8ad-4df6-8d45-124f11607504.png)
 
-  4. ### Screenshots:
+  4. ### Some screenshots of the visualizer while visualizing random DICOM data:
 
 ![sc2](https://user-images.githubusercontent.com/65744819/185790723-019268f9-9500-41d0-a910-c5e796c40f44.png)
  Figure 4: Two-channel CLSM image is rendered into a volume using a volume rendering algorithm.
