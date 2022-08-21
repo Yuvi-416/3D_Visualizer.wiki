@@ -17,17 +17,25 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
   2. ### Selection of the viewer:
      - Secondly, before uploading files/folders into the system, users must determine how or which viewer they wish to use to visualize their data. Three viewers are provided, each with its unique input intake functions and visualization features. When using the 3D viewer, users may upload several files by manually entering numbers in the **select the number of inputs field** or spinning the wheel, but in the case of tri-planar and MPR viewers, users are allowed to upload only one file/folder at a time.
      
-     ### For example to use a volume rendering viewer the process will be:
+     ### For example, to utilize a volume rendering viewer, follow these steps:
          
-        - First, select the 3D option (if the 3D option is selected then the other two tri-planar and MPR options will be disabled).
+        - First, choose the 3D option (if the 3D option is selected then the other two tri-planar and MPR options will be disabled).
 
           ![3D-1](https://user-images.githubusercontent.com/65744819/185787322-ab5cb26f-2fa1-42ab-8f58-e7d020d81f8f.png)
         
-        - In the second step, choose the volume rendering option instead of surface as in this example we are going to visualize our data in 3D volume space.
+        - In the second step, select volume rendering instead of surface since we will be visualizing our data in 3D volume space in this example.
                
           ![vol-1](https://user-images.githubusercontent.com/65744819/185787477-2f3b5e6b-5902-4df6-bf60-dad90a6110a1.png)
 
-        - In the third step, the user has to decide how many files/folders he/she wants to uploads (by default system always except one file and if the user uploads two files without increasing the **select the number of inputs field** to 2,3,..., then there will be an error in the promise).
+        - In the third stage, the user must first determine how many files/folders they want to upload (the system always excepts one file by default, and if the user uploads two files without increasing the **select the number of inputs field** to 2,3,... etc., an error will occur in the promise, and then the web-page will be reloaded). 
+           1. **Default scenario > upload just one folder**: Click the Choose Files option, upload only one folder, and then hit Render. Users can alter the colour code before or after the image is rendered, therefore changing it at the beginning is not necessary.
+
+          ![vol-2](https://user-images.githubusercontent.com/65744819/185787755-1cf368d5-c1f2-4caa-91e9-7d710b76aa92.png)
+          
+           2. **For two inputs > upload just two folders**: Click the Choose Files option and upload the first folder; similarly, press it again to upload the second folder; after both data have been uploaded one by one, press the render button (if the user did not upload the files correctly, then the system will display an error related to Promise, indicating that the user was required to upload two distinct data but only upload one data). 
+           
+          ![vol-3](https://user-images.githubusercontent.com/65744819/185788090-20925279-267d-4155-bee9-d3a2f3de7169.png)
+
               
 
 
