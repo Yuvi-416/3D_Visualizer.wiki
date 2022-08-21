@@ -36,7 +36,13 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
            
           ![vol-3](https://user-images.githubusercontent.com/65744819/185788090-20925279-267d-4155-bee9-d3a2f3de7169.png)
 
-              
+           3. **For ten inputs > upload ten folders**: By following the same steps as described in (a)(b), the user can be able to upload ten files.
+           
+          ![vol-4](https://user-images.githubusercontent.com/65744819/185788496-8ea678c1-4fb4-4f9e-ad24-e73a11a8b9c4.png)
+           
+           4. A complete representation of how the volume platform would appear if the user uploads ten image data folders.
+           
+          ![vol-5](https://user-images.githubusercontent.com/65744819/185788581-4ffa0203-29b6-404f-9b85-0b76e9bd5b2e.png)
 
 
 
