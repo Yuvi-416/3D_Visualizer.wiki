@@ -56,10 +56,21 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
 
   3. ### Features: 
            
-          1. Volume rendering viewer consists of four features: Image visibility on/off, opacity slider, sample distance slider, and colour.
-          2. Surface rendering viewer consists of four features: Image visibility on/off, opacity slider, Iso-value slider, and colour.
-           
+     - **Volume rendering** viewer consists of four features: Image visibility on/off, opacity slider, sample distance slider, and colour.
+     
+     ![vol-11](https://user-images.githubusercontent.com/65744819/185789777-b305df7f-c050-4805-b6f8-944d79376754.png)
 
+     - **Surface rendering** viewer consists of four features: Image visibility on/off, opacity slider, Iso-value slider, and colour.
+     
+     ![Screenshot from 2022-08-21 13-52-47](https://user-images.githubusercontent.com/65744819/185789783-f7d40cec-e23c-4fec-a946-325658667376.png)
+           
+     - **Tri-Planar viewer** consists of the following features: (XY, XZ, and YZ) slice slider, colour level/window slider, and mouse selector (rotate, pan, zoom).
+     
+     ![Screenshot from 2022-08-21 14-02-40](https://user-images.githubusercontent.com/65744819/185789931-7f8eec25-5014-4407-9405-9967a8cb888d.png)
+
+     - **Multi-planar reconstruction** consists of the following features:
+ 
+     ![Screenshot from 2022-08-21 14-04-58](https://user-images.githubusercontent.com/65744819/185790039-6fc82da0-2d9f-44ae-b3d6-6b3a4a1bdf4d.png)
 
 
 
