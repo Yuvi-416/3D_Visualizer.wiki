@@ -52,13 +52,27 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
             Figure 3: Four-channel CLSM image is rendered into a volume using a volume rendering algorithm.
             
            Likewise, the user can follow the same above-described steps to visualise their data in the surface, tri-planar, and MPR viewer.
-   
+  
+
   3. ### Features: 
            
-           1. Volume rendering viewer consists of four features: Image visibility on/off, opacity slider, sample distance slider, and colour.
+          1. Volume rendering viewer consists of four features: Image visibility on/off, opacity slider, sample distance slider, and colour.
+          2. Surface rendering viewer consists of four features: Image visibility on/off, opacity slider, Iso-value slider, and colour.
+           
 
-           ![vol-11](https://user-images.githubusercontent.com/65744819/185789412-219c6af8-b558-4fa8-bce1-23ac1170a36f.png)
-      
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
