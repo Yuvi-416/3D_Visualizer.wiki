@@ -72,6 +72,14 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
  
      ![Screenshot from 2022-08-21 14-04-58](https://user-images.githubusercontent.com/65744819/185790039-6fc82da0-2d9f-44ae-b3d6-6b3a4a1bdf4d.png)
 
+     - **Region of interest clipping** features: This feature will work with both volume and surface rendering viewers.
+     
+     ![Screenshot from 2022-08-21 14-32-14](https://user-images.githubusercontent.com/65744819/185791038-d60435b2-639b-42d8-8320-5f22bf4b0734.png)
+    
+     - **Z-voxel dimension scaling factor** features: This feature is still in the experiment phase, and for now it will only work with one stack of the image.
+
+     ![Screenshot from 2022-08-21 14-34-02](https://user-images.githubusercontent.com/65744819/185791113-fc06a584-f8ad-4df6-8d45-124f11607504.png)
+
   4. ### Screenshots:
 
 ![sc2](https://user-images.githubusercontent.com/65744819/185790723-019268f9-9500-41d0-a910-c5e796c40f44.png)
@@ -97,18 +105,6 @@ Figure 10: FIB-SEM microscope image is rendered into an MPR viewer.
 
 ![Screenshot from 2022-08-21 14-19-31](https://user-images.githubusercontent.com/65744819/185790946-e47a8139-4eb4-4f7b-955c-9f063a946a49.png)
 Figure 11: MRI brain image is rendered into an MPR viewer.
-
-
-
-
-
-
-
-
-
-
-
-
 
 Reference:
 1. Gupta, Yubraj, Carlos Costa, Eduardo Pinho, and Luís Bastião Silva. 2022. "DICOMization of Proprietary Files Obtained from Confocal, Whole-Slide, and FIB-SEM Microscope Scanners" Sensors 22, no. 6: 2322. https://doi.org/10.3390/s22062322
