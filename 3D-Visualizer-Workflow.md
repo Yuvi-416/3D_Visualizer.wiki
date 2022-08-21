@@ -44,8 +44,9 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
            
           ![vol-5](https://user-images.githubusercontent.com/65744819/185788581-4ffa0203-29b6-404f-9b85-0b76e9bd5b2e.png)
 
-
-
+           5. By following the above steps, now we will visualize a four-channel CLSM image into a volume rendering viewer.
+           
+           ![vol-6](https://user-images.githubusercontent.com/65744819/185788896-4c287edc-9f93-4218-9c6a-a9ab95c7dc0b.png)
 
 
 
