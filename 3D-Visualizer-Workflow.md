@@ -74,6 +74,29 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
 
   4. ### Screenshots:
 
+![sc2](https://user-images.githubusercontent.com/65744819/185790723-019268f9-9500-41d0-a910-c5e796c40f44.png)
+ Figure 4: Two-channel CLSM image is rendered into a volume using a volume rendering algorithm.
+
+![sc3](https://user-images.githubusercontent.com/65744819/185790755-7e6f6fd0-bc90-4a4a-aab2-f7b7e21783e7.png)
+ Figure 5: Two-channel CLSM image is rendered into a surface using a surface rendering algorithm.
+
+![sc1](https://user-images.githubusercontent.com/65744819/185790805-3aef4082-5164-470e-9f57-10f1b63c66c8.png)
+Figure 6: CT trauma image is rendered into volume rendering.
+
+![Screenshot from 2022-08-21 14-21-09](https://user-images.githubusercontent.com/65744819/185790813-25b5d38f-7d87-49d2-a2ef-1938912fe155.png)
+Figure 7: MRI brain image is rendered into volume rendering.
+
+![scr78](https://user-images.githubusercontent.com/65744819/185790894-e577f7e8-2c87-495f-8714-66539875bf0b.png)
+Figure 8: CT image is rendered into surface rendering.
+
+![scr5](https://user-images.githubusercontent.com/65744819/185790920-2fa82fe1-1cbc-4f5e-99a0-2d6f43b32f4f.png)
+Figure 9: FIB-SEM microscope image is rendered into a tri-planar viewer.
+
+![scr6](https://user-images.githubusercontent.com/65744819/185790932-8516b9c5-d731-457a-8b85-876705e226d6.png)
+Figure 10: FIB-SEM microscope image is rendered into an MPR viewer.
+
+![Screenshot from 2022-08-21 14-19-31](https://user-images.githubusercontent.com/65744819/185790946-e47a8139-4eb4-4f7b-955c-9f063a946a49.png)
+Figure 11: MRI brain image is rendered into an MPR viewer.
 
 
 
