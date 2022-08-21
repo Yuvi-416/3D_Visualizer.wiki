@@ -3,11 +3,13 @@ We developed an open-source web-based multidimensional 3D visualizer to visualiz
 In our 3D visualizer platform, we have implemented three distinct visualizers: 1). **3D (three-dimensional view)**, 2). **Tri-Planar (cross-sectional view)**, and 3). **MPR (orthogonal viewer)**. The 3D viewer is further separated into two viewers: i). **Volume** and ii). **Surface rendering**.
 
 ![vieww](https://user-images.githubusercontent.com/65744819/185785355-07693308-5bd8-44a6-b918-9b364a188d47.png)
+   Figure 1: Three-channel CLSM image is rendered into a volume using a volume rendering algorithm.
 
 ## What types of input files does our 3D visualization platform accepts?
 - As we all know, there is no data file format standardization in the microscope field, as there is in the medical industry, and our previous study discovered that there are more than dozens of file formats in the microscope field, and designing a visualizer for each file format is not viable. As a result, to reduce interoperability issues between scanners while also reducing proprietary issues within their file formats, we previously developed a conversion pipeline [1] that efficiently converts confocal laser scanning and focused ion beam electron microscope imaging modalities into **DICOM file standards**. Therefore, in a conclusion, our visualizer intakes a series of DICOM files as input.
 
 ![2](https://user-images.githubusercontent.com/65744819/185785534-4700c0e5-22e0-44a9-af84-c29b4c049ca9.png)
+   Figure 2: Shows the process of file conversion between raw and DICOM.
 
 ## How to use our 3D visualizer to visualize microscope imaging modalities data in 3D?
 - Below you will find the steps about how to use it:
@@ -22,9 +24,9 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
         - First, choose the 3D option (if the 3D option is selected then the other two tri-planar and MPR options will be disabled).
 
           ![3D-1](https://user-images.githubusercontent.com/65744819/185787322-ab5cb26f-2fa1-42ab-8f58-e7d020d81f8f.png)
-        
+           
         - In the second step, select volume rendering instead of surface since we will be visualizing our data in 3D volume space in this example.
-               
+     
           ![vol-1](https://user-images.githubusercontent.com/65744819/185787477-2f3b5e6b-5902-4df6-bf60-dad90a6110a1.png)
 
         - In the third stage, the user must first determine how many files/folders they want to upload (the system always excepts one file by default, and if the user uploads two files without increasing the **select the number of inputs field** to 2,3,... etc., an error will occur in the promise, and then the web-page will be reloaded). 
@@ -36,7 +38,7 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
            
           ![vol-3](https://user-images.githubusercontent.com/65744819/185788090-20925279-267d-4155-bee9-d3a2f3de7169.png)
 
-           3. **For ten inputs > upload ten folders**: By following the same steps as described in (a)(b), the user can be able to upload ten files.
+           3. **For ten inputs > upload ten folders**: By following the same steps as described in (a) (b), the user can be able to upload ten files.
            
           ![vol-4](https://user-images.githubusercontent.com/65744819/185788496-8ea678c1-4fb4-4f9e-ad24-e73a11a8b9c4.png)
            
@@ -47,9 +49,15 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
            5. By following the above steps, now we will visualize a four-channel CLSM image into a volume rendering viewer.
            
            ![vol-6](https://user-images.githubusercontent.com/65744819/185788896-4c287edc-9f93-4218-9c6a-a9ab95c7dc0b.png)
-
-
-
+            Figure 3: Four-channel CLSM image is rendered into a volume using a volume rendering algorithm.
+            
+           Likewise, the user can follow the same above-described steps to visualise their data in the surface, tri-planar, and MPR viewer.
+   
+  3. ### Features: 
+           1. Volume rendering viewer consists of four features: Image visibility on/off, opacity slider, sample distance slider, and colour.
+           
+           ![vol-11](https://user-images.githubusercontent.com/65744819/185789412-219c6af8-b558-4fa8-bce1-23ac1170a36f.png)
+      
 
 
 
