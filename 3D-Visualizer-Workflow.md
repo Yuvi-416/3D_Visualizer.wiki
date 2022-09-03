@@ -48,7 +48,8 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
 
            5. By following the above steps, now we will visualize a four-channel CLSM image into a volume rendering viewer.
            
-           ![vol-6](https://user-images.githubusercontent.com/65744819/185788896-4c287edc-9f93-4218-9c6a-a9ab95c7dc0b.png)
+            ![C3H_section_09_sur](https://user-images.githubusercontent.com/65744819/188279711-42e00339-1b73-4ec2-8b46-b996af379ccb.png)
+
             Figure 3: Four-channel CLSM image is rendered into a volume using a volume rendering algorithm.
             
            Likewise, the user can follow the same above-described steps to visualise their data in the surface, tri-planar, and MPR viewer.
