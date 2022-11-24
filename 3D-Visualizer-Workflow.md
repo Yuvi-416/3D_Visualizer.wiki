@@ -15,8 +15,8 @@ Note: It is now able to view photos with file extensions such as .dcm, .tif, .ti
 
 ## How to use our 3D visualizer to visualize microscope imaging modalities data in 3D?
 - Below you will find the steps about how to use it:
-  1. ### RAW to DICOM: 
-     - At the very first step, the user needs to convert their raw data files into DICOM standard format if they are not already in DICOM format. There are open-source packages available to accomplish this, such as the **OME-Bioformats** library, which can read microscope imaging raw data files, and the **Pydicom** library, which can read/write DICOM files.
+  1. ### RAW to DICOM, TIf, NRRD, and others: 
+     - At the very first step, the user needs to convert their raw data files into any abovementioned file formats if they are not already. There are open-source packages available to accomplish this, such as the **OME-Bioformats** library, which can read microscope imaging raw data files, and the **Pydicom** library, which can read/write DICOM files.
   
   2. ### Selection of the viewer:
      - Secondly, before uploading files/folders into the system, users must determine how or which viewer they wish to use to visualize their data. Three viewers are provided, each with its unique input intake functions and visualization features. When using the 3D viewer, users may upload several files by manually entering numbers in the **select the number of inputs field** or spinning the wheel, but in the case of tri-planar and MPR viewers, users are allowed to upload only one file/folder at a time.
