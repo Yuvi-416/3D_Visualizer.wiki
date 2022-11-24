@@ -8,7 +8,7 @@ In our 3D visualizer platform, we have implemented three distinct visualizers: 1
 ## What types of input files does our 3D visualization platform accepts?
 - As we all know, there is no data file format standardization in the microscope field, as there is in the medical industry, and our previous study discovered that there are more than dozens of file formats in the microscope field, and designing a visualizer for each file format is not viable. As a result, to reduce interoperability issues between scanners while also reducing proprietary issues within their file formats, we previously developed a conversion pipeline [1] that efficiently converts confocal laser scanning and focused ion beam electron microscope imaging modalities into **DICOM file standards**. Therefore, in a conclusion, our visualizer intakes a series of DICOM files as input.
 
-Note: It is now able to view photos with file extensions such as .dcm,.tif,.tiff,.nii,.bmp,.nrrd,.mha,.jpg,.png, and others.
+Note: It is now able to view photos with file extensions such as .dcm, .tif, .tiff, .nii, .bmp, .nrrd, .mha, .jpg, .png, and others.
 
 ![2](https://user-images.githubusercontent.com/65744819/185785534-4700c0e5-22e0-44a9-af84-c29b4c049ca9.png)
    Figure 2: Shows the process of file conversion between raw and DICOM.
