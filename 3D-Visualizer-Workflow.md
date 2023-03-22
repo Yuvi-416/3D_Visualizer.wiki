@@ -31,19 +31,11 @@ Note: It is now possible to view images with file extensions such as .dcm, .tif,
      
           ![vol-1](https://user-images.githubusercontent.com/65744819/185787477-2f3b5e6b-5902-4df6-bf60-dad90a6110a1.png)
           
-           2. **For two inputs > upload just two folders**: Click the Choose Files option and upload the first folder; similarly, press it again to upload the second folder; after both data have been uploaded one by one, press the render button (if the user did not upload the files correctly, then the system will display an error related to Promise, indicating that the user was required to upload two distinct data but only upload one data). 
-           
-          ![vol-3](https://user-images.githubusercontent.com/65744819/185788090-20925279-267d-4155-bee9-d3a2f3de7169.png)
-
-           3. **For ten inputs > upload ten folders**: By following the same steps as described in (a) (b), the user can be able to upload ten files.
-           
-          ![vol-4](https://user-images.githubusercontent.com/65744819/185788496-8ea678c1-4fb4-4f9e-ad24-e73a11a8b9c4.png)
-           
            4. A complete representation of how the volume platform would appear if the user uploads ten image data folders.
            
           ![vol-5](https://user-images.githubusercontent.com/65744819/185788581-4ffa0203-29b6-404f-9b85-0b76e9bd5b2e.png)
 
-           5. By following the above steps, now we will visualize a four-channel CLSM image into a volume rendering viewer.
+           5. By following the above steps, now we will visualize a four-channel CLSM image in a volume rendering viewer.
            
             ![C3H_section_09_sur](https://user-images.githubusercontent.com/65744819/188279711-42e00339-1b73-4ec2-8b46-b996af379ccb.png)
 
