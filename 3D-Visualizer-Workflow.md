@@ -30,11 +30,6 @@ Note: It is now possible to view images with file extensions such as .dcm, .tif,
         - In the second step, select volume rendering instead of surface since we will be visualizing our data in 3D volume space in this example.
      
           ![vol-1](https://user-images.githubusercontent.com/65744819/185787477-2f3b5e6b-5902-4df6-bf60-dad90a6110a1.png)
-
-        - In the third stage, the user must first determine how many files/folders they want to upload (the system always excepts one file by default, and if the user uploads two files without increasing the **select the number of inputs field** to 2,3,... etc., an error will occur in the promise, and then the web-page will be reloaded). 
-           1. **Default scenario > upload just one folder**: Click the Choose Files option, upload only one folder, and then hit Render. Users can alter the colour code before or after the image is rendered, therefore changing it at the beginning is not necessary.
-
-          ![vol-2](https://user-images.githubusercontent.com/65744819/185787755-1cf368d5-c1f2-4caa-91e9-7d710b76aa92.png)
           
            2. **For two inputs > upload just two folders**: Click the Choose Files option and upload the first folder; similarly, press it again to upload the second folder; after both data have been uploaded one by one, press the render button (if the user did not upload the files correctly, then the system will display an error related to Promise, indicating that the user was required to upload two distinct data but only upload one data). 
            
