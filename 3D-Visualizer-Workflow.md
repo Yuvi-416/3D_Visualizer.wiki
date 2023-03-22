@@ -16,7 +16,7 @@ Note: It is now possible to view images with file extensions such as .dcm, .tif,
 ## How to use our 3D visualizer to visualize microscope imaging modalities data in 3D?
 - Below you will find the steps about how to use it:
   1. ### RAW to DICOM, TIf, NRRD, and others: 
-     - At the very first step, the user needs to convert their raw data files into any abovementioned file formats if they are not already. There are open-source packages available to accomplish this, such as the **OME-Bioformats** library, which can read microscope imaging raw data files, and the **Pydicom** library, which can read/write DICOM files.
+     - At the very first step, the user needs to convert their raw data files into any abovementioned file formats if they are not already. There are open-source packages available to accomplish this, such as the **OME-Bioformats** library, which can read microscope imaging raw data files, and the **Pydicom** library, which can read/write DICOM files or the user can user other libraries or packages.
   
   2. ### Selection of the viewer:
      - Secondly, before uploading files/folders into the system, users must determine how or which viewer they wish to use to visualize their data. Three viewers are provided, each with its unique input intake functions and visualization features. When using the 3D viewer, users may upload several files by manually entering numbers in the **select the number of inputs field** or spinning the wheel, but in the case of tri-planar and MPR viewers, users are allowed to upload only one file/folder at a time.
@@ -30,12 +30,10 @@ Note: It is now possible to view images with file extensions such as .dcm, .tif,
         - In the second step, select volume rendering instead of surface since we will be visualizing our data in 3D volume space in this example.
      
           ![vol-1](https://user-images.githubusercontent.com/65744819/185787477-2f3b5e6b-5902-4df6-bf60-dad90a6110a1.png)
-          
-           4. A complete representation of how the volume platform would appear if the user uploads ten image data folders.
-           
-          ![vol-5](https://user-images.githubusercontent.com/65744819/185788581-4ffa0203-29b6-404f-9b85-0b76e9bd5b2e.png)
+    
+        - In the third step, load the image files. For example, if you have a four-channel CLSM image, first you need to split it into four color channels and save each channel in a separate folder. Likewise, you will have four folders with four channel files and later load them one by one. It does not matter whether the images are a sequence of images or already 3D data.
 
-           5. By following the above steps, now we will visualize a four-channel CLSM image in a volume rendering viewer.
+           3. By following the above steps, now we will visualize a four-channel CLSM image in a volume rendering viewer.
            
             ![C3H_section_09_sur](https://user-images.githubusercontent.com/65744819/188279711-42e00339-1b73-4ec2-8b46-b996af379ccb.png)
 
