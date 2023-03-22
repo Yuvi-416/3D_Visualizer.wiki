@@ -33,7 +33,7 @@ Note: It is now possible to view images with file extensions such as .dcm, .tif,
     
         - In the third step, load the image files. For example, if you have a four-channel CLSM image, first you need to split it into four color channels and save each channel in a separate folder. Likewise, you will have four folders with four channel files and later load them one by one. It does not matter whether the images are a sequence of images or already 3D data.
 
-           3. By following the above steps, now we will visualize a four-channel CLSM image in a volume rendering viewer.
+        - By following the above steps, now we will visualize a four-channel CLSM image in a volume rendering viewer.
            
             ![C3H_section_09_sur](https://user-images.githubusercontent.com/65744819/188279711-42e00339-1b73-4ec2-8b46-b996af379ccb.png)
 
